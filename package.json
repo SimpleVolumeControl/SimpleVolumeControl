@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@formatjs/intl-localematcher": "0.10.4",
-    "@next/bundle-analyzer": "16.5.1",
+    "@next/bundle-analyzer": "16.5.2",
     "cross-env": "10.1.0",
     "express": "5.3.0",
     "jotai": "2.20.3",
@@ -27,9 +27,9 @@
     "react-use-websocket": "4.13.0"
   },
   "devDependencies": {
-    "@babel/core": "8.1.7",
+    "@babel/core": "8.1.8",
     "@eslint/js": "10.0.1",
-    "@next/eslint-plugin-next": "16.5.1",
+    "@next/eslint-plugin-next": "16.5.2",
     "@tailwindcss/postcss": "4.3.5",
     "@tailwindcss/typography": "0.5.20",
     "@testing-library/dom": "10.4.2",
@@ -45,7 +45,7 @@
     "@vitejs/plugin-react": "6.3.1",
     "daisyui": "5.8.3",
     "eslint": "10.17.0",
-    "eslint-config-next": "16.5.1",
+    "eslint-config-next": "16.5.2",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "globals": "17.15.0",
