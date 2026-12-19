@@ -60,6 +60,6 @@
     "typescript": "5.9.3",
     "typescript-eslint": "8.76.0",
     "vitest": "5.1.2",
-    "ws": "8.23.2"
+    "ws": "8.23.3"
   }
 }
